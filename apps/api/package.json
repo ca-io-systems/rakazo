@@ -31,7 +31,7 @@
     "@rakazo/logging": "workspace:*",
     "@rakazo/memory": "workspace:*",
     "fflate": "0.8.3",
-    "hono": "4.13.14",
+    "hono": "4.13.26",
     "mermaid": "11.17.2"
   },
   "devDependencies": {
